@@ -1,0 +1,7 @@
+{
+  "rewrites": [
+    { "source": "/app", "destination": "/FGCAI App.dc.html" },
+    { "source": "/spec", "destination": "/Design Spec.dc.html" },
+    { "source": "/print", "destination": "/FGCAI App-print.dc.html" }
+  ]
+}

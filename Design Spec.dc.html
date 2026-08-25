@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FAF5EB;font-family:'Roboto',system-ui,sans-serif;color:#0F2A47}
+a{color:#0F2A47}a:hover{color:#5B8FC9}
+code{font:12px ui-monospace,Menlo,monospace;background:#FAF5EB;border-radius:4px;padding:1px 5px;color:#0F2A47}
+</style>
+</helmet>
+<div style="max-width:900px;margin:0 auto;padding:56px 32px 88px">
+  <div style="display:flex;align-items:center;gap:16px">
+    <img src="assets/fgcai-logo.png" alt="FGCAI" style="width:56px;height:56px;border-radius:50%;background:#FFFFFF;box-shadow:0 1px 3px rgba(15,42,71,.16)">
+    <div>
+      <div style="font:500 11px 'Roboto',sans-serif;letter-spacing:.12em;color:#5B8FC9">DEVELOPER HANDOFF · V2 · MATERIAL 3</div>
+      <div style="margin-top:2px;font:400 30px/1.15 'Roboto',sans-serif;color:#0F2A47">FGCAI mobile app — design spec</div>
+    </div>
+  </div>
+  <div style="margin-top:14px;font-size:14px;line-height:1.65;color:#5A6B7F;text-wrap:pretty">Native iOS + Android app replacing the Glide PWA (fgcai.glide.page). Two experiences in one account: a Member side for the congregation and a role-based Team side for staff. The interactive prototype (<a href="FGCAI App.dc.html">FGCAI App.dc.html</a>) is the source of truth for layout, motion and behavior; this page is the map.</div>
+
+  <div style="margin-top:44px;font:500 22px 'Roboto',sans-serif;color:#0F2A47">1 · Navigation</div>
+  <div style="margin-top:16px;display:grid;grid-template-columns:1fr 1fr;gap:16px">
+    <div style="background:#FFFFFF;border-radius:16px;padding:20px 22px;box-shadow:0 1px 3px rgba(15,42,71,.12),0 4px 12px rgba(15,42,71,.06)">
+      <div style="font:500 11px 'Roboto',sans-serif;letter-spacing:.12em;color:#5B8FC9">MEMBER SIDE</div>
+      <div style="margin-top:12px;font-size:13px;line-height:1.75;color:#0F2A47"><strong>Navigation bar:</strong> Home · Bookstore · Café · Events · Give</div>
+      <div style="margin-top:6px;font-size:13px;line-height:1.75;color:#0F2A47"><strong>☰ menu:</strong> Profile · Payments · Ministries · Contact Us · Switch view (staff only) · Sign out</div>
+      <div style="margin-top:6px;font-size:13px;line-height:1.75;color:#0F2A47"><strong>Auth:</strong> email → 6-digit PIN emailed → onboarding (name, phone, new/member) on first sign-in</div>
+    </div>
+    <div style="background:#FFFFFF;border-radius:16px;padding:20px 22px;box-shadow:0 1px 3px rgba(15,42,71,.12),0 4px 12px rgba(15,42,71,.06)">
+      <div style="font:500 11px 'Roboto',sans-serif;letter-spacing:.12em;color:#5B8FC9">TEAM SIDE</div>
+      <div style="margin-top:12px;font-size:13px;line-height:1.75;color:#0F2A47"><strong>Navigation bar:</strong> Dashboard for everyone · Orders (all roles except Support) · Messages (Admin, Events, Support) · Content (Admin all sections, Kitchen café only, Bookstore store only) · Donations (Admin only)</div>
+      <div style="margin-top:6px;font-size:13px;line-height:1.75;color:#0F2A47"><strong>View switch:</strong> chip in either header or ☰ menu → bottom sheet → crossfade swap. One account, no logout. Member-only accounts never see it.</div>
+    </div>
+  </div>
+
+  <div style="margin-top:44px;font:500 22px 'Roboto',sans-serif;color:#0F2A47">2 · Roles &amp; permissions</div>
+  <div style="margin-top:16px;background:#FFFFFF;border-radius:16px;overflow:hidden;box-shadow:0 1px 3px rgba(15,42,71,.12),0 4px 12px rgba(15,42,71,.06)">
+    <div style="display:grid;grid-template-columns:1.4fr .9fr .9fr .9fr .9fr .9fr;background:#C8DDF0">
+      <div style="padding:12px 18px"></div>
+      <div style="padding:12px 10px;font-size:11px;font-weight:500;letter-spacing:.08em;color:#0F2A47">ADMIN</div>
+      <div style="padding:12px 10px;font-size:11px;font-weight:500;letter-spacing:.08em;color:#0F2A47">KITCHEN</div>
+      <div style="padding:12px 10px;font-size:11px;font-weight:500;letter-spacing:.08em;color:#0F2A47">BOOKSTORE</div>
+      <div style="padding:12px 10px;font-size:11px;font-weight:500;letter-spacing:.08em;color:#0F2A47">EVENTS</div>
+      <div style="padding:12px 10px;font-size:11px;font-weight:500;letter-spacing:.08em;color:#0F2A47">SUPPORT</div>
+    </div>
+    <sc-for list="{{ perms }}" as="p" hint-placeholder-count="8">
+      <div style="display:grid;grid-template-columns:1.4fr .9fr .9fr .9fr .9fr .9fr">
+        <div style="padding:12px 18px;font-size:12.5px;font-weight:500;color:#0F2A47">{{ p.f }}</div>
+        <div style="padding:12px 10px;font-size:12.5px;color:#5A6B7F">{{ p.a }}</div>
+        <div style="padding:12px 10px;font-size:12.5px;color:#5A6B7F">{{ p.k }}</div>
+        <div style="padding:12px 10px;font-size:12.5px;color:#5A6B7F">{{ p.b }}</div>
+        <div style="padding:12px 10px;font-size:12.5px;color:#5A6B7F">{{ p.e }}</div>
+        <div style="padding:12px 10px;font-size:12.5px;color:#5A6B7F">{{ p.s }}</div>
+      </div>
+    </sc-for>
+  </div>
+  <div style="margin-top:10px;font-size:12px;line-height:1.6;color:#5B8FC9">Every staff role also has the full Member side via the view switch. Role assignment happens in Dashboard → Users &amp; roles (Admin only). Support Staff is the message desk; every submission also emails info@fgcai.org.</div>
+
+  <div style="margin-top:44px;font:500 22px 'Roboto',sans-serif;color:#0F2A47">3 · Key flows</div>
+  <div style="margin-top:16px;display:flex;flex-direction:column;gap:12px">
+    <sc-for list="{{ flows }}" as="fl" hint-placeholder-count="6">
+      <div style="background:#FFFFFF;border-radius:16px;padding:16px 20px;box-shadow:0 1px 3px rgba(15,42,71,.1)">
+        <div style="font-size:14px;font-weight:500;color:#0F2A47">{{ fl.t }}</div>
+        <div style="margin-top:5px;font-size:12.5px;line-height:1.65;color:#5A6B7F">{{ fl.s }}</div>
+      </div>
+    </sc-for>
+  </div>
+
+  <div style="margin-top:44px;font:500 22px 'Roboto',sans-serif;color:#0F2A47">4 · Design tokens</div>
+  <div style="margin-top:8px;font-size:13px;line-height:1.65;color:#5A6B7F">Eight colors, nothing else. 60% cream and white surfaces, 30% navy (headers, nav bar, primary buttons), 10% mid blue, light blue and gold accents. Gold stays under 5% — scripture card details, the active tab dot, small highlights.</div>
+  <div style="margin-top:16px;display:flex;flex-wrap:wrap;gap:12px">
+    <sc-for list="{{ colors }}" as="c" hint-placeholder-count="10">
+      <div style="flex:0 0 152px;background:#FFFFFF;border-radius:12px;overflow:hidden;box-shadow:0 1px 3px rgba(15,42,71,.12)">
+        <div style="height:56px;background:{{ c.hex }}"></div>
+        <div style="padding:10px 12px">
+          <div style="font-size:12px;font-weight:500;color:#0F2A47">{{ c.n }}</div>
+          <div style="margin-top:2px;font:11px ui-monospace,Menlo,monospace;color:#5B8FC9">{{ c.hex }}</div>
+          <div style="margin-top:3px;font-size:10.5px;line-height:1.4;color:#5A6B7F">{{ c.r }}</div>
+        </div>
+      </div>
+    </sc-for>
+  </div>
+  <div style="margin-top:16px;background:#FFFFFF;border-radius:16px;padding:20px 22px;display:grid;grid-template-columns:1fr 1fr;gap:22px;box-shadow:0 1px 3px rgba(15,42,71,.12),0 4px 12px rgba(15,42,71,.06)">
+    <div>
+      <div style="font:500 11px 'Roboto',sans-serif;letter-spacing:.12em;color:#5B8FC9">TYPE — M3 SCALE</div>
+      <div style="margin-top:10px;font:400 28px 'Roboto',sans-serif;color:#0F2A47">Roboto, one family</div>
+      <div style="margin-top:10px;font-size:12.5px;line-height:1.8;color:#0F2A47">Display 28/400 · Headline 22/400 · Title 16/500 · Body 14/400 · Label 11–12/500 with .09em tracking · scripture set in Georgia serif, cream on navy</div>
+      <div style="margin-top:8px;font-size:12px;line-height:1.6;color:#5B8FC9">Screen titles 26–28/700 navy on cream; weights 300–500 elsewhere. Min hit target 48px, generous spacing for older members.</div>
+    </div>
+    <div>
+      <div style="font:500 11px 'Roboto',sans-serif;letter-spacing:.12em;color:#5B8FC9">SHAPE, ELEVATION &amp; MOTION</div>
+      <div style="margin-top:10px;font-size:12.5px;line-height:1.8;color:#0F2A47">Shape: chips/inputs 12px · cards 16px · hero &amp; sheets 28px · FAB 16px · buttons full-round · floating nav bar pill (height ÷ 2), inset 16px from left, right and bottom<br>Elevation: level 1 <code>0 1 3</code> resting cards, level 3 FAB and bottom sheets<br>Motion: emphasized <code>cubic-bezier(.2,0,0,1)</code> at 200–350ms; standard 120ms for presses</div>
+    </div>
+  </div>
+  <div style="margin-top:12px;background:#FFFFFF;border-radius:16px;padding:20px 22px;box-shadow:0 1px 3px rgba(15,42,71,.12)">
+    <div style="font:500 11px 'Roboto',sans-serif;letter-spacing:.12em;color:#5B8FC9">M3 COMPONENTS IN USE</div>
+    <div style="margin-top:12px;font-size:12.5px;line-height:1.8;color:#0F2A47">Filled &amp; tonal buttons · text buttons · FAB (New Announcement on Dashboard, + on Content) · elevated and filled cards · filled text fields with floating labels · assist/filter chips · floating pill navigation bar (glass navy, gold active dot) · collapsing large top app bar (Home, Team Dashboard) · bottom sheets · list items without dividers · badges · segmented buttons.</div>
+    <div style="margin-top:14px;display:flex;flex-wrap:wrap;gap:8px">
+      <sc-for list="{{ chips }}" as="ch" hint-placeholder-count="5">
+        <span style="font-size:11px;font-weight:500;letter-spacing:.04em;color:{{ ch.fg }};background:{{ ch.bg }};border-radius:999px;padding:6px 12px">{{ ch.t }}</span>
+      </sc-for>
+    </div>
+  </div>
+
+  <div style="margin-top:44px;font:500 22px 'Roboto',sans-serif;color:#0F2A47">5 · Data model &amp; API</div>
+  <div style="margin-top:8px;font-size:13px;line-height:1.65;color:#5A6B7F">Indicative shapes, not a contract — enough for the backend to be built in parallel with the UI. All endpoints under <code>/v1</code>, JSON, bearer token from the PIN exchange.</div>
+  <div style="margin-top:16px;display:flex;flex-direction:column;gap:12px">
+    <sc-for list="{{ api }}" as="a" hint-placeholder-count="7">
+      <div style="background:#FFFFFF;border-radius:16px;padding:16px 20px;box-shadow:0 1px 3px rgba(15,42,71,.1)">
+        <div style="font-size:14px;font-weight:500;color:#0F2A47">{{ a.t }}</div>
+        <div style="margin-top:6px;font:12px/1.9 ui-monospace,Menlo,monospace;color:#0F2A47;white-space:pre-wrap">{{ a.e }}</div>
+        <div style="margin-top:8px;font-size:12.5px;line-height:1.65;color:#5A6B7F">{{ a.n }}</div>
+      </div>
+    </sc-for>
+  </div>
+
+  <div style="margin-top:44px;font:500 22px 'Roboto',sans-serif;color:#0F2A47">6 · Auth, payments &amp; form routing</div>
+  <div style="margin-top:16px;display:flex;flex-direction:column;gap:12px">
+    <div style="background:#FFFFFF;border-radius:16px;padding:20px 22px;box-shadow:0 1px 3px rgba(15,42,71,.12)">
+      <div style="font:500 11px 'Roboto',sans-serif;letter-spacing:.12em;color:#5B8FC9">PASSWORDLESS AUTH</div>
+      <div style="margin-top:10px;font-size:13px;line-height:1.75;color:#0F2A47">One path covers sign-in and sign-up: <code>POST /auth/pin</code> with an email always returns 200 (no account enumeration) and mails a 6-digit PIN valid 10 minutes, 5 attempts. <code>POST /auth/verify</code> exchanges email + PIN for a long-lived refresh token and a short access token; a brand-new account comes back with <code>onboarding_required: true</code> and the app shows the name / phone / new-or-member step. Roles travel in the token claims so the app can decide locally whether to show the view-switch chip and which Team tabs to mount.</div>
+    </div>
+    <div style="background:#FFFFFF;border-radius:16px;padding:20px 22px;box-shadow:0 1px 3px rgba(15,42,71,.12)">
+      <div style="font:500 11px 'Roboto',sans-serif;letter-spacing:.12em;color:#5B8FC9">PAYMENTS</div>
+      <div style="margin-top:10px;font-size:13px;line-height:1.75;color:#0F2A47">Three payment surfaces share one processor: café orders, bookstore orders, paid event registrations. Donations are separate — Give writes a donation record, not an order. Recommended shape: the app creates the order first (<code>status: pending</code>), asks the backend for a payment intent, then confirms with Apple Pay / Google Pay or card sheet; the webhook flips the order to <code>paid</code> and fires the push. Never trust a client-reported success. Refunds are issued from the processor dashboard and mirrored onto the record so Payments history stays a valid proof of payment.</div>
+    </div>
+    <div style="background:#FFFFFF;border-radius:16px;padding:20px 22px;box-shadow:0 1px 3px rgba(15,42,71,.12)">
+      <div style="font:500 11px 'Roboto',sans-serif;letter-spacing:.12em;color:#5B8FC9">FORM → EMAIL ROUTING (n8n)</div>
+      <div style="margin-top:10px;font-size:13px;line-height:1.75;color:#0F2A47">Every Contact Us submission does two things: it lands in Team → Messages, and it posts to an n8n webhook that emails info@fgcai.org so nothing is missed if no one opens the app. Payload: <code>form_type</code>, <code>member</code> (name, phone, email, member status), <code>fields</code> (the type-specific answers — baptism member status, baby name and birthday, prayer text), <code>submitted_at</code>, <code>message_id</code>. The n8n flow templates a subject per form type, sets reply-to to the member's email, and retries three times before writing a failure back to the message record. Because form types are data-driven, adding a new form needs no app release and no change to the webhook.</div>
+    </div>
+    <div style="background:#FFFFFF;border-radius:16px;padding:20px 22px;box-shadow:0 1px 3px rgba(15,42,71,.12)">
+      <div style="font:500 11px 'Roboto',sans-serif;letter-spacing:.12em;color:#5B8FC9">PUSH NOTIFICATIONS</div>
+      <div style="margin-top:10px;font-size:13px;line-height:1.75;color:#0F2A47">Three triggers only: order marked Ready (café or bookstore, to the buyer), event reminder the day before (to registrants), new announcement published (to everyone who opted in). Each maps to a deep link — order detail, event detail, home.</div>
+    </div>
+  </div>
+
+  <div style="margin-top:44px;font:500 22px 'Roboto',sans-serif;color:#0F2A47">7 · Build notes</div>
+  <div style="margin-top:16px;background:#FFFFFF;border-radius:16px;padding:20px 22px;font-size:13px;line-height:1.9;color:#0F2A47;box-shadow:0 1px 3px rgba(15,42,71,.12),0 4px 12px rgba(15,42,71,.06)">
+    <div>· Bottom navigation is a floating pill inset 16px from the edges: navy at 85% with a 12px backdrop blur, icons only until active, then the icon lifts 4px into a light-blue pill, its label fades in, and a gold dot appears above it (300ms spring).</div>
+    <div>· Top app bars sit on cream with a large bold navy title and no shadow — only a hairline border on scroll.</div>
+    <div>· Content management is soft-delete only — visibility toggle, never destructive.</div>
+    <div>· Contact Us form types are data-driven so the office can add new forms without an app release.</div>
+    <div>· Payments history doubles as proof of payment — keep statuses (PAID, PICKED UP, REGISTERED, REFUNDED) verbatim.</div>
+    <div>· Café meals are prepared in advance — no modifications or substitutions. The “Good to know” note on meal pages carries that message and is editable by kitchen staff (weekly facts, ingredients, dish origins).</div>
+    <div>· Café items can be marked Sold Out by kitchen staff the moment they run out, blocking new orders instantly.</div>
+    <div>· Give accepts a typed amount as well as the quick chips; no allergy or dietary field anywhere in the café flow.</div>
+    <div>· Every contact form submission is also routed to info@fgcai.org as a backup.</div>
+    <div>· Same Material 3 spec on both platforms; on Android the ☰ menu becomes a standard navigation drawer and back is handled by the system button.</div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      perms: [
+        { f: 'Dashboard stats', a: 'All', k: 'Café only', b: 'Store only', e: 'Events only', s: 'Messages' },
+        { f: 'Café orders', a: '✓', k: '✓', b: '—', e: '—', s: '—' },
+        { f: 'Bookstore orders', a: '✓', k: '—', b: '✓', e: '—', s: '—' },
+        { f: 'Event check-in', a: '✓', k: '—', b: '—', e: '✓', s: '—' },
+        { f: 'Messages', a: '✓', k: '—', b: '—', e: '✓', s: '✓' },
+        { f: 'Users & roles', a: '✓', k: '—', b: '—', e: '—', s: '—' },
+        { f: 'Donation records', a: '✓', k: '—', b: '—', e: '—', s: '—' },
+        { f: 'Content management', a: 'All', k: 'Café only', b: 'Store only', e: '—', s: '—' }
+      ],
+      flows: [
+        { t: 'Café order (Pre-Order / Ready-to-Go)', s: 'Café tab → segmented buttons → meal detail (photo, qty, editable “Good to know” note — meals are prepared in advance, no modifications) → review → pay → confirmation with order #. Kitchen can mark any item Sold Out instantly to stop new orders; status: To prepare → Ready → Picked up.' },
+        { t: 'Bookstore purchase', s: 'Grid (category chips + search) → product (size selector for clothing, qty, order notes) → Buy now, or Add to cart → cart (edit qty, remove) → checkout. Pickup at the bookstore table Sunday. Staff status: To fulfill → Ready → Picked up.' },
+        { t: 'Event registration', s: 'Event card or detail → paid events go through payment review; free events confirm instantly. Registration appears in Payments and in the Event staff check-in list.' },
+        { t: 'Giving', s: 'Amount (quick chips $25/$50/$100/$250 or typed custom amount) → purpose (Tithes, Offerings, General, Special) → confirm & give → success ring and warm thank-you. Records visible to Admin only.' },
+        { t: 'Contact forms', s: 'Form hub → Baptism / Baby Dedication / Prayer Request / Member Services. Each form asks its own questions (Baptism: member status; Baby Dedication: baby name and birthday) on top of prefilled name and phone. Submissions land in team Messages grouped by type, with mark-handled, and email info@fgcai.org.' },
+        { t: 'View switch', s: 'Staff-only chip → bottom sheet showing both views with the current one checked → 250ms crossfade swap. State resets to Home / Dashboard on switch.' }
+      ],
+      colors: [
+        { n: 'Deep navy', hex: '#0F2A47', r: 'primary — headers, nav, buttons, dark text' },
+        { n: 'Navy', hex: '#1E4976', r: 'gradient partner, secondary headers' },
+        { n: 'Mid blue', hex: '#5B8FC9', r: 'icons, links, active states' },
+        { n: 'Light blue', hex: '#C8DDF0', r: 'tonal fills, chips, badges' },
+        { n: 'Cream', hex: '#FAF5EB', r: 'app background, all screens' },
+        { n: 'White', hex: '#FFFFFF', r: 'cards and elevated surfaces only' },
+        { n: 'Warm gold', hex: '#D4A94A', r: 'accent, max 5%' },
+        { n: 'Muted text', hex: '#5A6B7F', r: 'secondary text' }
+      ],
+      chips: [
+        { t: 'PAID / FREE', fg: '#0F2A47', bg: '#C8DDF0' },
+        { t: 'TO PREPARE', fg: '#0F2A47', bg: 'rgba(212,169,74,.22)' },
+        { t: 'INFO / TAG', fg: '#0F2A47', bg: '#C8DDF0' },
+        { t: 'UNPAID / SOLD OUT', fg: '#0F2A47', bg: 'rgba(212,169,74,.22)' },
+        { t: 'DONE / HIDDEN', fg: '#5A6B7F', bg: '#C8DDF0' }
+      ],
+      api: [
+        { t: 'Auth', e: 'POST /auth/pin          { email }\nPOST /auth/verify       { email, pin } → { access, refresh, onboarding_required, roles[] }\nPATCH /me               { name, phone, member_status }', n: 'roles[] is one of member, admin, kitchen, bookstore, events, support — an account can hold several.' },
+        { t: 'Café', e: 'GET  /cafe/items?mode=preorder|ready   → { id, name, price, photo, good_to_know, sold_out }\nPATCH /cafe/items/:id                  { sold_out, good_to_know }   (kitchen, admin)\nPOST /orders                           { type:"cafe", items:[{id,qty}] }', n: 'good_to_know is free rich text owned by kitchen staff. sold_out blocks new orders server-side, not just in the UI.' },
+        { t: 'Bookstore', e: 'GET  /store/products?category=          → { id, name, price, photo, sizes[], stock }\nPOST /cart/items                        { product_id, size, qty, note }\nPOST /orders                            { type:"store", cart_id }', n: 'Sizes only exist on clothing; an empty sizes[] hides the selector.' },
+        { t: 'Orders (team)', e: 'GET   /team/orders?type=&status=\nPATCH /team/orders/:id   { status:"preparing"|"ready"|"picked_up" }', n: 'Scoped by role — kitchen sees café only, bookstore sees store only. Setting ready fires the push.' },
+        { t: 'Events', e: 'GET  /events                            → { id, title, starts_at, price, capacity, registered }\nPOST /events/:id/register               { qty } → payment intent if price > 0\nGET  /team/events/:id/checkin           (events, admin)\nPOST /team/events/:id/checkin           { registration_id }', n: 'Free events confirm in one step; paid ones route through the payment intent.' },
+        { t: 'Giving', e: 'POST /donations        { amount_cents, purpose }\nGET  /team/donations   (admin only)', n: 'Purpose is one of tithes, offerings, general, special. Amount comes from a chip or a typed value.' },
+        { t: 'Messages & forms', e: 'GET  /forms                    → data-driven form definitions\nPOST /forms/:type/submit       { fields } → also POSTs the n8n webhook\nGET  /team/messages?type=      (admin, events, support)\nPATCH /team/messages/:id       { handled: true }', n: 'Form definitions carry their own field list, so a new form type is a content change, not a release.' },
+        { t: 'Content', e: 'GET   /team/content?section=announcements|cafe|store|events|ministries\nPOST  /team/content            { section, payload }\nPATCH /team/content/:id        { visible: false }', n: 'Soft delete only — visible: false, never a destructive DELETE.' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

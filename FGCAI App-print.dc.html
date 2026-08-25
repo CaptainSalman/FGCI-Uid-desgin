@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="omelette-print-source" content="v1787158378184553 FGCAI App.dc.html">
+<title>FGCAI mobile app — screens (print)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+* { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+* { animation-delay: -99s !important; animation-duration: .001s !important;
+    animation-iteration-count: 1 !important; animation-fill-mode: both !important;
+    animation-play-state: running !important; transition-duration: 0s !important; }
+doc-page:not(:defined){visibility:hidden}
+body{margin:0;font-family:'Roboto',system-ui,sans-serif;color:#0F2A47}
+.page{background:#FAF5EB;padding:40px;box-sizing:border-box;display:flex;flex-direction:column}
+.cap{font:500 11px 'Roboto',sans-serif;letter-spacing:.14em;color:#5A6B7F;margin:0 0 10px}
+.row{display:flex;gap:24px;justify-content:center;flex:1}
+.col{display:flex;flex-direction:column}
+.phw{width:351px}
+.lbl{font:500 10.5px 'Roboto',sans-serif;letter-spacing:.12em;color:#5B8FC9;margin-bottom:8px}
+.ph{width:390px;height:844px;transform:scale(.9);transform-origin:top left;background:#FAF5EB;border-radius:28px;overflow:hidden;position:relative;border:1px solid #C8DDF0;box-shadow:0 10px 30px rgba(15,42,71,.10);box-sizing:border-box}
+.tb{position:absolute;bottom:16px;left:16px;right:16px;background:rgba(15,42,71,.9);border-radius:34px;box-shadow:0 8px 32px rgba(15,42,71,.25);display:flex;padding:10px 6px 12px}
+.ti{flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;font-size:0;font-weight:500;color:#C8DDF0;position:relative}
+.ti.on{color:#FFFFFF;font-size:11px}
+.ti.on>svg{background:rgba(91,143,201,.2);box-sizing:content-box;padding:6px 15px;border-radius:999px;transform:translateY(-4px)}
+.ti.on::before{content:'';position:absolute;top:-1px;left:50%;margin-left:-2.5px;width:5px;height:5px;border-radius:50%;background:#D4A94A}
+.kick{font:500 11px 'Roboto',sans-serif;letter-spacing:.12em;color:#D4A94A}
+.h1{margin-top:4px;font:400 28px 'Roboto',sans-serif;color:#0F2A47}
+.card{background:#FFFFFF;border-radius:16px;box-shadow:0 1px 3px rgba(15,42,71,.14)}
+.strip{background:repeating-linear-gradient(45deg,#C8DDF0,#C8DDF0 10px,#C8DDF0 10px,#C8DDF0 20px);display:flex;align-items:center;justify-content:center;color:#5A6B7F;font:10px 'Roboto',sans-serif}
+.gold{display:flex;align-items:center;gap:8px;background:#C8DDF0;border-radius:12px;padding:10px 13px;font-size:12px;font-weight:500;color:#0F2A47}
+.cta{border-radius:999px;background:#0F2A47;color:#FFFFFF;padding:17px;font-size:15.5px;font-weight:500;text-align:center;box-shadow:0 8px 22px rgba(15,42,71,.28)}
+.seg{background:#C8DDF0;border-radius:999px;padding:3px;display:flex;gap:3px}
+.sgb{flex:1;border-radius:999px;padding:10px 6px;font-size:13px;font-weight:500;color:#5A6B7F;text-align:center}
+.sga{background:#0F2A47;color:#FFFFFF}
+.chip{font-size:10px;font-weight:500;letter-spacing:.06em;border-radius:999px;padding:4px 9px}
+.pill{font-size:9.5px;font-weight:500;letter-spacing:.05em;border-radius:999px;padding:3px 8px}
+.inp{border:none;border-bottom:1px solid #5B8FC9;border-radius:12px 12px 0 0;background:#C8DDF0;padding:14px;font-size:14px;color:#5A6B7F}
+.flab{font-size:13px;font-weight:500;color:#0F2A47}
+</style>
+</head>
+<body>
+<doc-page>
+
+<section class="page" id="cover" style="align-items:center;justify-content:center;text-align:center">
+  <img src="assets/fgcai-logo.png" alt="FGCAI" style="width:110px;height:110px;border-radius:50%;background:#FFFFFF">
+  <div style="margin-top:28px;font:600 12px 'Roboto',sans-serif;letter-spacing:.18em;color:#5B8FC9">DESIGN PROTOTYPE · SCREEN GALLERY</div>
+  <div style="margin-top:10px;font:400 40px/1.15 'Roboto',sans-serif;color:#0F2A47;max-width:560px">FGCAI mobile app</div>
+  <div style="margin-top:14px;font-size:15px;line-height:1.6;color:#5A6B7F;max-width:480px">Native iOS + Android app replacing the Glide PWA. One account, two experiences: a Member side for the congregation and a role-based Team side for staff, joined by an instant view switch.</div>
+  <div style="margin-top:34px;display:flex;gap:10px;justify-content:center">
+    <span class="pill" style="color:#0F2A47;background:#C8DDF0">MEMBER SIDE · 8 SCREENS</span>
+    <span class="pill" style="color:#0F2A47;background:rgba(212,169,74,.22)">TEAM SIDE · 2 SCREENS</span>
+    <span class="pill" style="color:#0F2A47;background:#C8DDF0">VIEW SWITCH + AUTH</span>
+  </div>
+  <div style="margin-top:44px;font-size:12px;color:#5A6B7F">August 2026 · The interactive prototype (FGCAI App.dc.html) is the source of truth · Photos are placeholders</div>
+</section>
+
+<section class="page" id="p1">
+  <p class="cap">01 · MEMBER — HOME &amp; FRELA'S CAFÉ</p>
+  <div class="row">
+    <div class="phw"><div class="lbl">HOME</div><div class="ph">
+      <div style="background:linear-gradient(165deg,#5B8FC9 0%,#0F2A47 55%,#0F2A47 100%);padding:60px 20px 40px;border-radius:0 0 30px 30px">
+        <div style="display:flex;align-items:center;gap:12px">
+          <img src="assets/fgcai-logo.png" alt="" style="width:36px;height:36px;border-radius:50%;background:#FFFFFF">
+          <div style="flex:1;font-size:11px;font-weight:600;letter-spacing:.14em;color:rgba(255,255,255,.65)">FGCAI · HAZEL CREST, IL</div>
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none"><path d="M6 16v-5a6 6 0 0 1 12 0v5l2 2H4l2-2Z" stroke="rgba(255,255,255,.85)" stroke-width="1.7" stroke-linejoin="round"></path><path d="M10 20.5a2 2 0 0 0 4 0" stroke="rgba(255,255,255,.85)" stroke-width="1.7" stroke-linecap="round"></path></svg>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 7h16M4 12h16M4 17h10" stroke="rgba(255,255,255,.85)" stroke-width="1.8" stroke-linecap="round"></path></svg>
+        </div>
+        <div style="margin-top:20px;font:600 15px 'Roboto',sans-serif;color:#C8DDF0">Sunday, August 16</div>
+        <div style="margin-top:4px;font-size:27px;font-weight:700;letter-spacing:-.02em;color:#FFFFFF">Good morning, Denise</div>
+        <div style="margin-top:14px;display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.1);border-radius:999px;padding:8px 14px">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M7 4 3 8l4 4M3 8h14M17 20l4-4-4-4M21 16H7" stroke="#C8DDF0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+          <span style="font-size:12.5px;font-weight:600;color:#FFFFFF">Member View</span><span style="font-size:12.5px;color:rgba(255,255,255,.55)">· Switch</span>
+        </div>
+      </div>
+      <div style="margin:-24px 16px 0;background:#FFFFFF;border-radius:20px;padding:20px;box-shadow:0 10px 30px rgba(15,42,71,.12)">
+        <div style="font:600 10.5px 'Roboto',sans-serif;letter-spacing:.16em;color:#5B8FC9">VERSE OF THE DAY</div>
+        <div style="margin-top:10px;font:500 19px/1.5 'Roboto',sans-serif;color:#0F2A47">“This is the day the Lord has made; let us rejoice and be glad in it.”</div>
+        <div style="margin-top:10px;font:600 13px 'Roboto',sans-serif;color:#5B8FC9">— Psalm 118:24</div>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:6px;padding:20px 16px 6px;text-align:center">
+        <div><div style="width:54px;height:54px;border-radius:18px;background:#C8DDF0;margin:0 auto;display:flex;align-items:center;justify-content:center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 20s-7-4.5-9-9c-1.3-3 1-6.5 4.2-6.5 2 0 3.3 1.1 4.8 3.1 1.5-2 2.8-3.1 4.8-3.1C20 4.5 22.3 8 21 11c-2 4.5-9 9-9 9Z" stroke="#0F2A47" stroke-width="1.7" stroke-linejoin="round"></path></svg></div><div style="margin-top:7px;font-size:11.5px;font-weight:600;color:#0F2A47">Give</div></div>
+        <div><div style="width:54px;height:54px;border-radius:18px;background:#C8DDF0;margin:0 auto;display:flex;align-items:center;justify-content:center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 8h12v6a5 5 0 0 1-5 5h-2a5 5 0 0 1-5-5V8Z" stroke="#0F2A47" stroke-width="1.7" stroke-linejoin="round"></path><path d="M16 9.5h1.5a2.5 2.5 0 0 1 0 5H16" stroke="#0F2A47" stroke-width="1.7"></path></svg></div><div style="margin-top:7px;font-size:11.5px;font-weight:600;color:#0F2A47">Café</div></div>
+        <div><div style="width:54px;height:54px;border-radius:18px;background:#C8DDF0;margin:0 auto;display:flex;align-items:center;justify-content:center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 6c-2-1.6-5-1.6-8-.3V19c3-1.3 6-1.3 8 .3 2-1.6 5-1.6 8-.3V5.7c-3-1.3-6-1.3-8 .3Z" stroke="#0F2A47" stroke-width="1.7" stroke-linejoin="round"></path><path d="M12 6v13.3" stroke="#0F2A47" stroke-width="1.7"></path></svg></div><div style="margin-top:7px;font-size:11.5px;font-weight:600;color:#0F2A47">Bookstore</div></div>
+        <div><div style="width:54px;height:54px;border-radius:18px;background:#C8DDF0;margin:0 auto;display:flex;align-items:center;justify-content:center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5" stroke="#0F2A47" stroke-width="1.7"></rect><path d="M3.5 9.5h17M8 3v4M16 3v4" stroke="#0F2A47" stroke-width="1.7" stroke-linecap="round"></path></svg></div><div style="margin-top:7px;font-size:11.5px;font-weight:600;color:#0F2A47">Events</div></div>
+      </div>
+      <div style="display:flex;align-items:baseline;justify-content:space-between;padding:16px 20px 10px">
+        <div style="font:500 19px 'Roboto',sans-serif;color:#0F2A47">Happening soon</div>
+        <div style="font-size:12.5px;font-weight:600;color:#5B8FC9">See all</div>
+      </div>
+      <div style="display:flex;gap:12px;padding:0 16px">
+        <div class="card" style="flex:0 0 236px;overflow:hidden">
+          <div class="strip" style="height:96px">event photo</div>
+          <div style="padding:12px 14px 14px">
+            <div style="display:flex;gap:6px"><span class="chip" style="color:#0F2A47;background:#C8DDF0">Conference</span><span class="chip" style="color:#0F2A47;background:rgba(212,169,74,.22)">$25</span></div>
+            <div style="margin-top:8px;font-size:14.5px;font-weight:700">Wholeness Conference</div>
+            <div style="margin-top:3px;font-size:12px;color:#5A6B7F">Sat, Sep 12 · 10 AM · Main Sanctuary</div>
+          </div>
+        </div>
+        <div class="card" style="flex:0 0 236px;overflow:hidden">
+          <div class="strip" style="height:96px">event photo</div>
+          <div style="padding:12px 14px 14px">
+            <div style="display:flex;gap:6px"><span class="chip" style="color:#0F2A47;background:#C8DDF0">Fellowship</span><span class="chip" style="color:#0F2A47;background:#C8DDF0">FREE</span></div>
+            <div style="margin-top:8px;font-size:14.5px;font-weight:700">Community Cookout</div>
+          </div>
+        </div>
+      </div>
+      <div class="tb">
+        <div class="ti on"><svg width="23" height="23" viewBox="0 0 24 24" fill="none"><path d="M3.5 10.5 12 4l8.5 6.5" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path><path d="M5.5 9.5V20h13V9.5" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg>Home</div>
+        <div class="ti"><svg width="23" height="23" viewBox="0 0 24 24" fill="none"><path d="M12 6c-2-1.6-5-1.6-8-.3V19c3-1.3 6-1.3 8 .3 2-1.6 5-1.6 8-.3V5.7c-3-1.3-6-1.3-8 .3Z" stroke="#C8DDF0" stroke-width="1.8" stroke-linejoin="round"></path><path d="M12 6v13.3" stroke="#C8DDF0" stroke-width="1.8"></path></svg>Bookstore</div>
+        <div class="ti"><svg width="23" height="23" viewBox="0 0 24 24" fill="none"><path d="M4 8h12v6a5 5 0 0 1-5 5h-2a5 5 0 0 1-5-5V8Z" stroke="#C8DDF0" stroke-width="1.8" stroke-linejoin="round"></path><path d="M16 9.5h1.5a2.5 2.5 0 0 1 0 5H16" stroke="#C8DDF0" stroke-width="1.8"></path></svg>Café</div>
+        <div class="ti"><svg width="23" height="23" viewBox="0 0 24 24" fill="none"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5" stroke="#C8DDF0" stroke-width="1.8"></rect><path d="M3.5 9.5h17M8 3v4M16 3v4" stroke="#C8DDF0" stroke-width="1.8" stroke-linecap="round"></path></svg>Events</div>
+        <div class="ti"><svg width="23" height="23" viewBox="0 0 24 24" fill="none"><path d="M12 20s-7-4.5-9-9c-1.3-3 1-6.5 4.2-6.5 2 0 3.3 1.1 4.8 3.1 1.5-2 2.8-3.1 4.8-3.1C20 4.5 22.3 8 21 11c-2 4.5-9 9-9 9Z" stroke="#C8DDF0" stroke-width="1.8" stroke-linejoin="round"></path></svg>Give</div>
+      </div>
+    </div></div>
+    <div class="phw"><div class="lbl">FRELA'S CAFÉ</div><div class="ph">
+      <div style="padding:64px 20px 0">
+        <div class="kick">KITCHEN MINISTRY</div>
+        <div class="h1">Frela's Café</div>
+      </div>
+      <div class="seg" style="margin:16px 16px 0"><div class="sgb sga">Pre-Order</div><div class="sgb">Ready-to-Go</div></div>
+      <div class="gold" style="margin:12px 16px 0">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="#0F2A47" stroke-width="1.7"></circle><path d="M12 7.5v5l3 2" stroke="#0F2A47" stroke-width="1.7" stroke-linecap="round"></path></svg>
+        Order by Saturday 6 PM · pickup after each service
+      </div>
+      <div style="margin:12px 16px 0;display:flex;align-items:center;gap:9px;background:#FFFFFF;border:1px solid #C8DDF0;border-radius:14px;padding:12px 14px">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="6.5" stroke="#C8DDF0" stroke-width="1.8"></circle><path d="M15.8 15.8 20 20" stroke="#C8DDF0" stroke-width="1.8" stroke-linecap="round"></path></svg>
+        <span style="font-size:14px;color:#5A6B7F">Search the menu</span>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:10px;padding:14px 16px">
+        <div class="card" style="padding:10px;display:flex;gap:13px;align-items:center">
+          <div class="strip" style="flex:0 0 82px;height:82px;border-radius:13px">meal</div>
+          <div style="flex:1"><div style="font-size:15px;font-weight:700">Pastelón</div><div style="margin-top:3px;font-size:12px;line-height:1.45;color:#5A6B7F">Traditional layered casserole with sweet plantains, seasoned meat, and cheese.</div><div style="margin-top:7px;font-size:14px;font-weight:700;color:#5B8FC9">$12.00</div></div>
+        </div>
+        <div class="card" style="padding:10px;display:flex;gap:13px;align-items:center">
+          <div class="strip" style="flex:0 0 82px;height:82px;border-radius:13px">meal</div>
+          <div style="flex:1"><div style="font-size:15px;font-weight:700">Honey Sriracha Salmon Bowl</div><div style="margin-top:3px;font-size:12px;line-height:1.45;color:#5A6B7F">Caramelized salmon bites on rice with veggies and creamy avocado.</div><div style="margin-top:7px;font-size:14px;font-weight:700;color:#5B8FC9">$12.00</div></div>
+        </div>
+        <div class="card" style="padding:10px;display:flex;gap:13px;align-items:center">
+          <div class="strip" style="flex:0 0 82px;height:82px;border-radius:13px">meal</div>
+          <div style="flex:1"><div style="font-size:15px;font-weight:700">Soul Food Bowl</div><div style="margin-top:3px;font-size:12px;line-height:1.45;color:#5A6B7F">Turkey, yams, greens, mac &amp; dressing with cranberry sauce.</div><div style="margin-top:7px;font-size:14px;font-weight:700;color:#5B8FC9">$12.00</div></div>
+        </div>
+        <div class="card" style="padding:10px;display:flex;gap:13px;align-items:center">
+          <div class="strip" style="flex:0 0 82px;height:82px;border-radius:13px">meal</div>
+          <div style="flex:1"><div style="font-size:15px;font-weight:700">White Chili Chicken Soup</div><div style="margin-top:3px;font-size:12px;line-height:1.45;color:#5A6B7F">Chicken breast in a creamy broth with navy beans.</div><div style="margin-top:7px;font-size:14px;font-weight:700;color:#5B8FC9">$12.00</div></div>
+        </div>
+      </div>
+      <div class="tb">
+        <div class="ti"><svg width="23" height="23" viewBox="0 0 24 24" fill="none"><path d="M3.5 10.5 12 4l8.5 6.5" stroke="#C8DDF0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path><path d="M5.5 9.5V20h13V9.5" stroke="#C8DDF0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg>Home</div>
+        <div class="ti"><svg width="23" height="23" viewBox="0 0 24 24" fill="none"><path d="M12 6c-2-1.6-5-1.6-8-.3V19c3-1.3 6-1.3 8 .3 2-1.6 5-1.6 8-.3V5.7c-3-1.3-6-1.3-8 .3Z" stroke="#C8DDF0" stroke-width="1.8" stroke-linejoin="round"></path><path d="M12 6v13.3" stroke="#C8DDF0" stroke-width="1.8"></path></svg>Bookstore</div>
+        <div class="ti on"><svg width="23" height="23" viewBox="0 0 24 24" fill="none"><path d="M4 8h12v6a5 5 0 0 1-5 5h-2a5 5 0 0 1-5-5V8Z" stroke="#FFFFFF" stroke-width="1.8" stroke-linejoin="round"></path><path d="M16 9.5h1.5a2.5 2.5 0 0 1 0 5H16" stroke="#FFFFFF" stroke-width="1.8"></path></svg>Café</div>
+        <div class="ti"><svg width="23" height="23" viewBox="0 0 24 24" fill="none"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5" stroke="#C8DDF0" stroke-width="1.8"></rect><path d="M3.5 9.5h17M8 3v4M16 3v4" stroke="#C8DDF0" stroke-width="1.8" stroke-linecap="round"></path></svg>Events</div>
+        <div class="ti"><svg width="23" height="23" viewBox="0 0 24 24" fill="none"><path d="M12 20s-7-4.5-9-9c-1.3-3 1-6.5 4.2-6.5 2 0 3.3 1.1 4.8 3.1 1.5-2 2.8-3.1 4.8-3.1C20 4.5 22.3 8 21 11c-2 4.5-9 9-9 9Z" stroke="#C8DDF0" stroke-width="1.8" stroke-linejoin="round"></path></svg>Give</div>
+      </div>
+    </div></div>
+  </div>
+</section>
+
+<section class="page" id="p2">
+  <p class="cap">02 · MEMBER — CAFÉ ORDER FLOW &amp; BOOKSTORE</p>
+  <div class="row">
+    <div class="phw"><div class="lbl">MEAL DETAIL · QTY + GOOD TO KNOW</div><div class="ph">
+      <div style="position:absolute;top:58px;left:16px;z-index:5;width:40px;height:40px;border-radius:50%;border:1px solid #C8DDF0;background:rgba(255,255,255,.92);display:flex;align-items:center;justify-content:center"><svg width="10" height="17" viewBox="0 0 12 20" fill="none"><path d="M10 2 2 10l8 8" stroke="#0F2A47" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+      <div class="strip" style="height:218px">meal photo</div>
+      <div style="padding:20px">
+        <div style="display:flex;align-items:baseline;justify-content:space-between;gap:12px">
+          <div style="font:700 23px 'Roboto',sans-serif;color:#0F2A47">Soul Food Bowl</div>
+          <div style="font-size:18px;font-weight:700;color:#5B8FC9">$12.00</div>
+        </div>
+        <div style="margin-top:8px;font-size:13.5px;line-height:1.55;color:#5A6B7F">Turkey, yams, greens, mac &amp; dressing with cranberry sauce. Thanksgiving in a bowl.</div>
+        <div class="gold" style="margin-top:14px">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5" stroke="#0F2A47" stroke-width="1.7"></rect><path d="M3.5 9.5h17M8 3v4M16 3v4" stroke="#0F2A47" stroke-width="1.7" stroke-linecap="round"></path></svg>
+          Pickup Sunday, Aug 23 · after the 10 AM service
+        </div>
+        <div style="margin-top:22px;display:flex;align-items:center;justify-content:space-between">
+          <div style="font-size:15px;font-weight:700">Quantity</div>
+          <div style="display:flex;align-items:center;gap:14px">
+            <div style="width:44px;height:44px;border-radius:50%;border:1px solid #C8DDF0;background:#FFFFFF;display:flex;align-items:center;justify-content:center;font-size:22px;color:#0F2A47">−</div>
+            <div style="font-size:18px;font-weight:700">2</div>
+            <div style="width:44px;height:44px;border-radius:50%;background:#0F2A47;display:flex;align-items:center;justify-content:center;font-size:22px;color:#FFFFFF">+</div>
+          </div>
+        </div>
+        <div style="margin-top:22px">
+          <div style="font-size:15px;font-weight:500">Good to know</div>
+          <div style="margin-top:4px;font-size:12px;color:#5A6B7F">Written by the kitchen team, updated weekly.</div>
+          <div style="margin-top:10px;background:#C8DDF0;border-radius:12px;padding:14px;font-size:12.5px;line-height:1.6;color:#0F2A47">Pastelón is Puerto Rico's answer to lasagna — sweet plantains in place of pasta. Ours is made with seasoned ground turkey and a blend of white cheeses.<br><br>Meals are prepared in advance, so no modifications or substitutions.</div>
+        </div>
+      </div>
+      <div style="position:absolute;bottom:0;left:0;right:0;padding:14px 16px 34px;background:linear-gradient(rgba(250,245,235,0),#FAF5EB 40%)">
+        <div class="cta">Add to Sunday order · $24.00</div>
+      </div>
+    </div></div>
+    <div class="phw"><div class="lbl">BOOKSTORE · SEARCH + CART</div><div class="ph">
+      <div style="padding:64px 20px 0;display:flex;align-items:flex-end;justify-content:space-between">
+        <div><div class="kick">CHURCH STORE</div><div class="h1">Bookstore</div></div>
+        <div style="position:relative;width:44px;height:44px;border-radius:50%;border:1px solid #C8DDF0;background:#FFFFFF;display:flex;align-items:center;justify-content:center">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M5.5 8h13l-1.2 12H6.7L5.5 8Z" stroke="#0F2A47" stroke-width="1.7" stroke-linejoin="round"></path><path d="M9 10V6a3 3 0 0 1 6 0v4" stroke="#0F2A47" stroke-width="1.7" stroke-linecap="round"></path></svg>
+          <span style="position:absolute;top:-3px;right:-3px;min-width:18px;height:18px;border-radius:999px;background:#5B8FC9;color:#FFFFFF;font-size:10.5px;font-weight:500;display:flex;align-items:center;justify-content:center">2</span>
+        </div>
+      </div>
+      <div style="margin:14px 16px 0;display:flex;align-items:center;gap:9px;background:#FFFFFF;border:1px solid #C8DDF0;border-radius:14px;padding:12px 14px">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="6.5" stroke="#C8DDF0" stroke-width="1.8"></circle><path d="M15.8 15.8 20 20" stroke="#C8DDF0" stroke-width="1.8" stroke-linecap="round"></path></svg>
+        <span style="font-size:14px;color:#5A6B7F">Search books, clothing, merch</span>
+      </div>
+      <div style="display:flex;gap:8px;padding:14px 16px 4px">
+        <span style="border-radius:999px;padding:8px 16px;font-size:12.5px;font-weight:600;background:#0F2A47;color:#FFFFFF">All</span>
+        <span style="border:1px solid #C8DDF0;border-radius:999px;padding:8px 16px;font-size:12.5px;font-weight:600;background:#FFFFFF;color:#5A6B7F">Books</span>
+        <span style="border:1px solid #C8DDF0;border-radius:999px;padding:8px 16px;font-size:12.5px;font-weight:600;background:#FFFFFF;color:#5A6B7F">Clothing</span>
+        <span style="border:1px solid #C8DDF0;border-radius:999px;padding:8px 16px;font-size:12.5px;font-weight:600;background:#FFFFFF;color:#5A6B7F">Merch</span>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:14px 16px">
+        <div class="card" style="overflow:hidden"><div class="strip" style="height:118px">product photo</div><div style="padding:11px 13px 13px"><div style="font-size:10px;font-weight:700;letter-spacing:.08em;color:#5A6B7F">BOOKS</div><div style="margin-top:4px;font-size:13.5px;font-weight:700;line-height:1.3">Activate Your Angels</div><div style="margin-top:6px;display:flex;justify-content:space-between"><span style="font-size:14px;font-weight:700;color:#5B8FC9">$14.99</span><span style="font-size:10px;font-weight:700;color:#0F2A47">Available</span></div></div></div>
+        <div class="card" style="overflow:hidden"><div class="strip" style="height:118px">product photo</div><div style="padding:11px 13px 13px"><div style="font-size:10px;font-weight:700;letter-spacing:.08em;color:#5A6B7F">CLOTHING</div><div style="margin-top:4px;font-size:13.5px;font-weight:700;line-height:1.3">He Saves Hoodie — White</div><div style="margin-top:6px;display:flex;justify-content:space-between"><span style="font-size:14px;font-weight:700;color:#5B8FC9">$30.00</span><span style="font-size:10px;font-weight:700;color:#0F2A47">Available</span></div></div></div>
+        <div class="card" style="overflow:hidden"><div class="strip" style="height:118px">product photo</div><div style="padding:11px 13px 13px"><div style="font-size:10px;font-weight:700;letter-spacing:.08em;color:#5A6B7F">BOOKS</div><div style="margin-top:4px;font-size:13.5px;font-weight:700;line-height:1.3">Under Siege</div><div style="margin-top:6px;display:flex;justify-content:space-between"><span style="font-size:14px;font-weight:700;color:#5B8FC9">$29.99</span><span style="font-size:10px;font-weight:700;color:#0F2A47">3 left</span></div></div></div>
+        <div class="card" style="overflow:hidden"><div class="strip" style="height:118px">product photo</div><div style="padding:11px 13px 13px"><div style="font-size:10px;font-weight:700;letter-spacing:.08em;color:#5A6B7F">MERCH</div><div style="margin-top:4px;font-size:13.5px;font-weight:700;line-height:1.3">FGCAI Ceramic Mug</div><div style="margin-top:6px;display:flex;justify-content:space-between"><span style="font-size:14px;font-weight:700;color:#5B8FC9">$10.00</span><span style="font-size:10px;font-weight:700;color:#0F2A47">Available</span></div></div></div>
+      </div>
+      <div class="tb">
+        <div class="ti"><svg width="23" height="23" viewBox="0 0 24 24" fill="none"><path d="M3.5 10.5 12 4l8.5 6.5" stroke="#C8DDF0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path><path d="M5.5 9.5V20h13V9.5" stroke="#C8DDF0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg>Home</div>
+        <div class="ti on"><svg width="23" height="23" viewBox="0 0 24 24" fill="none"><path d="M12 6c-2-1.6-5-1.6-8-.3V19c3-1.3 6-1.3 8 .3 2-1.6 5-1.6 8-.3V5.7c-3-1.3-6-1.3-8 .3Z" stroke="#FFFFFF" stroke-width="1.8" stroke-linejoin="round"></path><path d="M12 6v13.3" stroke="#FFFFFF" stroke-width="1.8"></path></svg>Bookstore</div>
+        <div class="ti"><svg width="23" height="23" viewBox="0 0 24 24" fill="none"><path d="M4 8h12v6a5 5 0 0 1-5 5h-2a5 5 0 0 1-5-5V8Z" stroke="#C8DDF0" stroke-width="1.8" stroke-linejoin="round"></path><path d="M16 9.5h1.5a2.5 2.5 0 0 1 0 5H16" stroke="#C8DDF0" stroke-width="1.8"></path></svg>Café</div>
+        <div class="ti"><svg width="23" height="23" viewBox="0 0 24 24" fill="none"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5" stroke="#C8DDF0" stroke-width="1.8"></rect><path d="M3.5 9.5h17M8 3v4M16 3v4" stroke="#C8DDF0" stroke-width="1.8" stroke-linecap="round"></path></svg>Events</div>
+        <div class="ti"><svg width="23" height="23" viewBox="0 0 24 24" fill="none"><path d="M12 20s-7-4.5-9-9c-1.3-3 1-6.5 4.2-6.5 2 0 3.3 1.1 4.8 3.1 1.5-2 2.8-3.1 4.8-3.1C20 4.5 22.3 8 21 11c-2 4.5-9 9-9 9Z" stroke="#C8DDF0" stroke-width="1.8" stroke-linejoin="round"></path></svg>Give</div>
+      </div>
+    </div></div>
+  </div>
+</section>
+
+<section class="page" id="p3">
+  <p class="cap">03 · MEMBER — PRODUCT DETAIL &amp; EVENTS</p>
+  <div class="row">
+    <div class="phw"><div class="lbl">PRODUCT · SIZE + CART</div><div class="ph">
+      <div style="position:absolute;top:58px;left:16px;z-index:5;width:40px;height:40px;border-radius:50%;border:1px solid #C8DDF0;background:rgba(255,255,255,.92);display:flex;align-items:center;justify-content:center"><svg width="10" height="17" viewBox="0 0 12 20" fill="none"><path d="M10 2 2 10l8 8" stroke="#0F2A47" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+      <div class="strip" style="height:230px">product photo</div>
+      <div style="padding:20px">
+        <div style="display:flex;align-items:baseline;justify-content:space-between;gap:12px">
+          <div style="font:700 22px 'Roboto',sans-serif;color:#0F2A47">He Saves Hoodie — Beige</div>
+          <div style="font-size:18px;font-weight:700;color:#5B8FC9">$30.00</div>
+        </div>
+        <div style="margin-top:6px;display:flex;align-items:center;gap:6px"><span style="width:7px;height:7px;border-radius:50%;background:#5B8FC9"></span><span style="font-size:12px;font-weight:600;color:#0F2A47">Available</span></div>
+        <div style="margin-top:10px;font-size:13.5px;line-height:1.55;color:#5A6B7F">Heavyweight hoodie with the He Saves drip print (John 3:16). Unisex fit.</div>
+        <div style="margin-top:20px;font-size:15px;font-weight:700">Size</div>
+        <div style="margin-top:10px;display:flex;gap:8px">
+          <div style="width:46px;height:44px;border-radius:12px;border:1.5px solid #C8DDF0;background:#FFFFFF;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:700;color:#5A6B7F">S</div>
+          <div style="width:46px;height:44px;border-radius:12px;border:1.5px solid #0F2A47;background:#0F2A47;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:700;color:#FFFFFF">M</div>
+          <div style="width:46px;height:44px;border-radius:12px;border:1.5px solid #C8DDF0;background:#FFFFFF;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:700;color:#5A6B7F">L</div>
+          <div style="width:46px;height:44px;border-radius:12px;border:1.5px solid #C8DDF0;background:#FFFFFF;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:700;color:#5A6B7F">XL</div>
+        </div>
+        <div style="margin-top:20px;display:flex;align-items:center;justify-content:space-between">
+          <div style="font-size:15px;font-weight:700">Quantity</div>
+          <div style="display:flex;align-items:center;gap:14px">
+            <div style="width:44px;height:44px;border-radius:50%;border:1px solid #C8DDF0;background:#FFFFFF;display:flex;align-items:center;justify-content:center;font-size:22px;color:#0F2A47">−</div>
+            <div style="font-size:18px;font-weight:700">1</div>
+            <div style="width:44px;height:44px;border-radius:50%;background:#0F2A47;display:flex;align-items:center;justify-content:center;font-size:22px;color:#FFFFFF">+</div>
+          </div>
+        </div>
+        <div style="margin-top:20px"><div style="font-size:15px;font-weight:700">Order notes</div><div class="inp" style="margin-top:10px">Anything the bookstore team should know</div></div>
+      </div>
+      <div style="position:absolute;bottom:0;left:0;right:0;padding:14px 16px 34px;background:linear-gradient(rgba(250,245,235,0),#FAF5EB 40%);display:flex;gap:10px">
+        <div style="flex:1;border:1.5px solid #0F2A47;border-radius:16px;background:#FFFFFF;color:#0F2A47;padding:16px 8px;font-size:14px;font-weight:700;text-align:center">Add to cart</div>
+        <div style="flex:1.4;border-radius:16px;background:#0F2A47;color:#FFFFFF;padding:16px 8px;font-size:14px;font-weight:700;text-align:center">Buy now · $30.00</div>
+      </div>
+    </div></div>
+    <div class="phw"><div class="lbl">EVENTS · REGISTER</div><div class="ph">
+      <div style="padding:64px 20px 0"><div class="kick">GATHER WITH US</div><div class="h1">Events</div></div>
+      <div style="display:flex;flex-direction:column;gap:12px;padding:16px">
+        <div class="card" style="overflow:hidden">
+          <div class="strip" style="height:110px">event photo</div>
+          <div style="padding:14px 16px 16px">
+            <div style="display:flex;gap:6px"><span class="chip" style="color:#0F2A47;background:#C8DDF0">Conference</span><span class="chip" style="color:#0F2A47;background:rgba(212,169,74,.22)">$25</span></div>
+            <div style="margin-top:9px;font-size:16px;font-weight:700">Wholeness Conference</div>
+            <div style="margin-top:3px;font-size:12.5px;color:#5A6B7F">Sat, Sep 12 · 10 AM · Main Sanctuary</div>
+            <div style="margin-top:7px;font-size:12.5px;line-height:1.5;color:#5A6B7F">A full-day conference on God's desire for your mind, body &amp; spirit, with Apostle Wilson.</div>
+            <div style="margin-top:12px;display:inline-block;border-radius:12px;background:#0F2A47;color:#FFFFFF;padding:12px 22px;font-size:13px;font-weight:700">Register · $25.00</div>
+          </div>
+        </div>
+        <div class="card" style="overflow:hidden">
+          <div class="strip" style="height:110px">event photo</div>
+          <div style="padding:14px 16px 16px">
+            <div style="display:flex;gap:6px"><span class="chip" style="color:#0F2A47;background:#C8DDF0">Fellowship</span><span class="chip" style="color:#0F2A47;background:#C8DDF0">FREE</span></div>
+            <div style="margin-top:9px;font-size:16px;font-weight:700">Community Cookout</div>
+            <div style="margin-top:3px;font-size:12.5px;color:#5A6B7F">Sun, Aug 30 · after service · Back lot</div>
+            <div style="margin-top:7px;font-size:12.5px;line-height:1.5;color:#5A6B7F">Burgers, music and fellowship on the back lot — bring the whole family.</div>
+            <div style="margin-top:12px;display:inline-block;border-radius:12px;background:#0F2A47;color:#FFFFFF;padding:12px 22px;font-size:13px;font-weight:700">Register free</div>
+          </div>
+        </div>
+      </div>
+      <div class="tb">
+        <div class="ti"><svg width="23" height="23" viewBox="0 0 24 24" fill="none"><path d="M3.5 10.5 12 4l8.5 6.5" stroke="#C8DDF0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path><path d="M5.5 9.5V20h13V9.5" stroke="#C8DDF0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg>Home</div>
+        <div class="ti"><svg width="23" height="23" viewBox="0 0 24 24" fill="none"><path d="M12 6c-2-1.6-5-1.6-8-.3V19c3-1.3 6-1.3 8 .3 2-1.6 5-1.6 8-.3V5.7c-3-1.3-6-1.3-8 .3Z" stroke="#C8DDF0" stroke-width="1.8" stroke-linejoin="round"></path><path d="M12 6v13.3" stroke="#C8DDF0" stroke-width="1.8"></path></svg>Bookstore</div>
+        <div class="ti"><svg width="23" height="23" viewBox="0 0 24 24" fill="none"><path d="M4 8h12v6a5 5 0 0 1-5 5h-2a5 5 0 0 1-5-5V8Z" stroke="#C8DDF0" stroke-width="1.8" stroke-linejoin="round"></path><path d="M16 9.5h1.5a2.5 2.5 0 0 1 0 5H16" stroke="#C8DDF0" stroke-width="1.8"></path></svg>Café</div>
+        <div class="ti on"><svg width="23" height="23" viewBox="0 0 24 24" fill="none"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5" stroke="#FFFFFF" stroke-width="1.8"></rect><path d="M3.5 9.5h17M8 3v4M16 3v4" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"></path></svg>Events</div>
+        <div class="ti"><svg width="23" height="23" viewBox="0 0 24 24" fill="none"><path d="M12 20s-7-4.5-9-9c-1.3-3 1-6.5 4.2-6.5 2 0 3.3 1.1 4.8 3.1 1.5-2 2.8-3.1 4.8-3.1C20 4.5 22.3 8 21 11c-2 4.5-9 9-9 9Z" stroke="#C8DDF0" stroke-width="1.8" stroke-linejoin="round"></path></svg>Give</div>
+      </div>
+    </div></div>
+  </div>
+</section>
+
+<section class="page" id="p4">
+  <p class="cap">04 · MEMBER — GIVING &amp; PAYMENTS</p>
+  <div class="row">
+    <div class="phw"><div class="lbl">GIVE · AMOUNT + PURPOSE</div><div class="ph">
+      <div style="padding:64px 20px 0">
+        <div class="kick">TITHES &amp; OFFERINGS</div>
+        <div class="h1">Give</div>
+        <div style="margin-top:6px;font:500 13.5px 'Roboto',sans-serif;color:#5A6B7F">“God loves a cheerful giver.” — 2 Corinthians 9:7</div>
+        <div class="card" style="margin-top:22px;border-radius:20px;padding:22px 20px;text-align:center">
+          <div style="display:flex;align-items:baseline;justify-content:center;gap:2px">
+            <span style="font:700 26px 'Roboto',sans-serif;color:#5B8FC9">$</span>
+            <span style="font:700 46px 'Roboto',sans-serif;color:#0F2A47">50</span>
+          </div>
+          <div style="margin-top:14px;display:flex;gap:8px;justify-content:center">
+            <span style="border:1px solid #C8DDF0;background:#FFFFFF;color:#5A6B7F;border-radius:999px;padding:8px 14px;font-size:13px;font-weight:700">$25</span>
+            <span style="border:1px solid #0F2A47;background:#0F2A47;color:#FFFFFF;border-radius:999px;padding:8px 14px;font-size:13px;font-weight:700">$50</span>
+            <span style="border:1px solid #C8DDF0;background:#FFFFFF;color:#5A6B7F;border-radius:999px;padding:8px 14px;font-size:13px;font-weight:700">$100</span>
+            <span style="border:1px solid #C8DDF0;background:#FFFFFF;color:#5A6B7F;border-radius:999px;padding:8px 14px;font-size:13px;font-weight:700">$250</span>
+          </div>
+        </div>
+        <div style="margin-top:22px;font-size:15px;font-weight:700">Purpose</div>
+        <div style="margin-top:10px;display:grid;grid-template-columns:1fr 1fr;gap:10px">
+          <div style="border:1.5px solid #0F2A47;background:#C8DDF0;border-radius:16px;padding:14px"><div style="font-size:13.5px;font-weight:700">Tithes</div><div style="margin-top:3px;font-size:11px;color:#5A6B7F">Bring the whole tithe</div></div>
+          <div style="border:1.5px solid #C8DDF0;background:#FFFFFF;border-radius:16px;padding:14px"><div style="font-size:13.5px;font-weight:700">Offerings</div><div style="margin-top:3px;font-size:11px;color:#5A6B7F">Above and beyond</div></div>
+          <div style="border:1.5px solid #C8DDF0;background:#FFFFFF;border-radius:16px;padding:14px"><div style="font-size:13.5px;font-weight:700">General Donation</div><div style="margin-top:3px;font-size:11px;color:#5A6B7F">Where it's needed most</div></div>
+          <div style="border:1.5px solid #C8DDF0;background:#FFFFFF;border-radius:16px;padding:14px"><div style="font-size:13.5px;font-weight:700">Special Offering</div><div style="margin-top:3px;font-size:11px;color:#5A6B7F">Building &amp; missions</div></div>
+        </div>
+      </div>
+      <div style="position:absolute;bottom:0;left:0;right:0;padding:14px 16px 34px;background:linear-gradient(rgba(250,245,235,0),#FAF5EB 40%)">
+        <div class="cta">Confirm &amp; give $50.00</div>
+        <div style="margin-top:9px;text-align:center;font-size:11px;color:#5A6B7F">Processed securely · receipt saved to Payments.</div>
+      </div>
+    </div></div>
+    <div class="phw"><div class="lbl">PAYMENTS · PROOF OF PAYMENT</div><div class="ph">
+      <div style="padding:64px 20px 0">
+        <div style="font-size:13px;font-weight:600;color:#5B8FC9">‹ Home</div>
+        <div class="h1" style="margin-top:10px">Payments</div>
+        <div style="margin-top:4px;font-size:12.5px;color:#5A6B7F">Every purchase, order and gift — your proof of payment.</div>
+      </div>
+      <div class="card" style="margin:18px 16px 0;overflow:hidden">
+        <div style="display:flex;align-items:center;gap:12px;padding:13px 15px;border-bottom:1px solid #C8DDF0">
+          <div style="width:38px;height:38px;border-radius:50%;background:#C8DDF0;display:flex;align-items:center;justify-content:center;font:500 15px 'Roboto',sans-serif;color:#0F2A47">C</div>
+          <div style="flex:1"><div style="font-size:13px;font-weight:700">Café · Soul Food Bowl × 2</div><div style="margin-top:2px;font-size:11px;color:#5A6B7F">Aug 10 · order #1038</div></div>
+          <div style="text-align:right"><div style="font-size:13.5px;font-weight:500;color:#0F2A47">$24.00</div><span class="pill" style="color:#0F2A47;background:#C8DDF0">PAID</span></div>
+        </div>
+        <div style="display:flex;align-items:center;gap:12px;padding:13px 15px;border-bottom:1px solid #C8DDF0">
+          <div style="width:38px;height:38px;border-radius:50%;background:#C8DDF0;display:flex;align-items:center;justify-content:center;font:500 15px 'Roboto',sans-serif;color:#0F2A47">G</div>
+          <div style="flex:1"><div style="font-size:13px;font-weight:700">Giving · Tithes</div><div style="margin-top:2px;font-size:11px;color:#5A6B7F">Aug 10</div></div>
+          <div style="text-align:right"><div style="font-size:13.5px;font-weight:500;color:#0F2A47">$120.00</div><span class="pill" style="color:#0F2A47;background:#C8DDF0">PAID</span></div>
+        </div>
+        <div style="display:flex;align-items:center;gap:12px;padding:13px 15px;border-bottom:1px solid #C8DDF0">
+          <div style="width:38px;height:38px;border-radius:50%;background:#C8DDF0;display:flex;align-items:center;justify-content:center;font:500 15px 'Roboto',sans-serif;color:#0F2A47">B</div>
+          <div style="flex:1"><div style="font-size:13px;font-weight:700">Bookstore · He Saves Hoodie (M)</div><div style="margin-top:2px;font-size:11px;color:#5A6B7F">Aug 3 · order #0977</div></div>
+          <div style="text-align:right"><div style="font-size:13.5px;font-weight:500;color:#0F2A47">$30.00</div><span class="pill" style="color:#0F2A47;background:#C8DDF0">PICKED UP</span></div>
+        </div>
+        <div style="display:flex;align-items:center;gap:12px;padding:13px 15px;border-bottom:1px solid #C8DDF0">
+          <div style="width:38px;height:38px;border-radius:50%;background:#C8DDF0;display:flex;align-items:center;justify-content:center;font:500 15px 'Roboto',sans-serif;color:#0F2A47">E</div>
+          <div style="flex:1"><div style="font-size:13px;font-weight:700">Event · Wholeness Conference</div><div style="margin-top:2px;font-size:11px;color:#5A6B7F">Jul 28 · 1 seat</div></div>
+          <div style="text-align:right"><div style="font-size:13.5px;font-weight:500;color:#0F2A47">$25.00</div><span class="pill" style="color:#0F2A47;background:#C8DDF0">REGISTERED</span></div>
+        </div>
+        <div style="display:flex;align-items:center;gap:12px;padding:13px 15px">
+          <div style="width:38px;height:38px;border-radius:50%;background:#C8DDF0;display:flex;align-items:center;justify-content:center;font:500 15px 'Roboto',sans-serif;color:#0F2A47">C</div>
+          <div style="flex:1"><div style="font-size:13px;font-weight:700">Café · Pastelón × 1</div><div style="margin-top:2px;font-size:11px;color:#5A6B7F">Jul 27 · order #0912</div></div>
+          <div style="text-align:right"><div style="font-size:13.5px;font-weight:500;color:#0F2A47">$12.00</div><span class="pill" style="color:#5A6B7F;background:#C8DDF0">REFUNDED</span></div>
+        </div>
+      </div>
+    </div></div>
+  </div>
+</section>
+
+<section class="page" id="p5">
+  <p class="cap">05 · TEAM SIDE — ADMIN DASHBOARD &amp; ORDERS</p>
+  <div class="row">
+    <div class="phw"><div class="lbl">TEAM DASHBOARD · ADMIN</div><div class="ph" style="background:#C8DDF0">
+      <div style="background:linear-gradient(165deg,#0F2A47 0%,#0F2A47 100%);padding:60px 20px 24px">
+        <div style="display:flex;align-items:center;gap:8px">
+          <span style="font:600 10.5px 'Roboto',sans-serif;letter-spacing:.18em;color:#C8DDF0">TEAM VIEW</span>
+          <span style="font-size:10.5px;font-weight:700;color:#0F2A47;background:#C8DDF0;border-radius:6px;padding:3px 8px">ADMIN</span>
+          <div style="flex:1"></div>
+          <div style="display:inline-flex;align-items:center;gap:7px;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.1);border-radius:999px;padding:7px 12px">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none"><path d="M7 4 3 8l4 4M3 8h14M17 20l4-4-4-4M21 16H7" stroke="#C8DDF0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+            <span style="font-size:11.5px;font-weight:600;color:#FFFFFF">Member View</span>
+          </div>
+        </div>
+        <div style="margin-top:16px;font-size:24px;font-weight:700;color:#FFFFFF">Good morning, Denise</div>
+        <div style="margin-top:3px;font-size:12.5px;color:rgba(255,255,255,.6)">Sunday, August 16 · everything's on track</div>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:16px 16px 0">
+        <div style="background:#FFFFFF;border:1px solid #C8DDF0;border-radius:16px;padding:14px 16px"><div style="font-size:23px;font-weight:500;color:#0F2A47">14</div><div style="margin-top:2px;font-size:11.5px;font-weight:600;color:#5A6B7F">Café orders today</div><div style="margin-top:5px;font-size:11px;font-weight:700;color:#0F2A47">5 to prepare</div></div>
+        <div style="background:#FFFFFF;border:1px solid #C8DDF0;border-radius:16px;padding:14px 16px"><div style="font-size:23px;font-weight:500;color:#0F2A47">6</div><div style="margin-top:2px;font-size:11.5px;font-weight:600;color:#5A6B7F">Bookstore orders</div><div style="margin-top:5px;font-size:11px;font-weight:700;color:#0F2A47">2 awaiting pickup</div></div>
+        <div style="background:#FFFFFF;border:1px solid #C8DDF0;border-radius:16px;padding:14px 16px"><div style="font-size:23px;font-weight:500;color:#0F2A47">32</div><div style="margin-top:2px;font-size:11.5px;font-weight:600;color:#5A6B7F">Event registrations</div><div style="margin-top:5px;font-size:11px;font-weight:700;color:#0F2A47">18 checked in</div></div>
+        <div style="background:#FFFFFF;border:1px solid #C8DDF0;border-radius:16px;padding:14px 16px"><div style="font-size:23px;font-weight:500;color:#0F2A47">$4,280</div><div style="margin-top:2px;font-size:11.5px;font-weight:600;color:#5A6B7F">Giving this week</div><div style="margin-top:5px;font-size:11px;font-weight:700;color:#0F2A47">↑ 12% vs last week</div></div>
+      </div>
+      <div style="padding:18px 20px 10px;font:500 17px 'Roboto',sans-serif;color:#0F2A47">Needs attention</div>
+      <div style="display:flex;flex-direction:column;gap:8px;padding:0 16px">
+        <div style="background:rgba(212,169,74,.22);border-radius:12px;padding:13px 15px;display:flex;align-items:center;gap:11px"><span style="width:8px;height:8px;border-radius:50%;background:#5B8FC9"></span><span style="flex:1;font-size:13px;font-weight:500;color:#0F2A47">2 café items are marked sold out</span></div>
+        <div style="background:#FFFFFF;border-radius:12px;box-shadow:0 1px 3px rgba(15,42,71,.14);padding:13px 15px;display:flex;align-items:center;gap:11px"><span style="width:8px;height:8px;border-radius:50%;background:#0F2A47"></span><span style="flex:1;font-size:13px;font-weight:600;color:#0F2A47">2 new prayer requests to acknowledge</span></div>
+      </div>
+      <div style="display:flex;align-items:baseline;justify-content:space-between;padding:18px 20px 10px">
+        <div style="font:500 17px 'Roboto',sans-serif;color:#0F2A47">Users &amp; roles</div>
+        <div style="font-size:11px;color:#5A6B7F">Tap a role to reassign</div>
+      </div>
+      <div style="margin:0 16px;background:#FFFFFF;border:1px solid #C8DDF0;border-radius:18px;overflow:hidden">
+        <div style="display:flex;align-items:center;gap:12px;padding:12px 15px;border-bottom:1px solid #C8DDF0">
+          <div style="width:36px;height:36px;border-radius:50%;background:#C8DDF0;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:#0F2A47">DC</div>
+          <div style="flex:1"><div style="font-size:13.5px;font-weight:700">Denise Carter</div><div style="font-size:11px;color:#5A6B7F">Staff since 2021</div></div>
+          <span class="pill" style="background:#0F2A47;color:#FFFFFF;padding:6px 12px;font-size:11px">Admin</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:12px;padding:12px 15px;border-bottom:1px solid #C8DDF0">
+          <div style="width:36px;height:36px;border-radius:50%;background:#C8DDF0;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:#0F2A47">MR</div>
+          <div style="flex:1"><div style="font-size:13.5px;font-weight:700">Marcus Reed</div><div style="font-size:11px;color:#5A6B7F">Kitchen team</div></div>
+          <span class="pill" style="background:rgba(212,169,74,.22);color:#0F2A47;padding:6px 12px;font-size:11px">Kitchen Staff</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:12px;padding:12px 15px">
+          <div style="width:36px;height:36px;border-radius:50%;background:#C8DDF0;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:#0F2A47">AT</div>
+          <div style="flex:1"><div style="font-size:13.5px;font-weight:700">Alicia Thompson</div><div style="font-size:11px;color:#5A6B7F">Bookstore team</div></div>
+          <span class="pill" style="background:#C8DDF0;color:#0F2A47;padding:6px 12px;font-size:11px">Bookstore Staff</span>
+        </div>
+      </div>
+      <div class="tb">
+        <div class="ti on"><svg width="23" height="23" viewBox="0 0 24 24" fill="none"><rect x="4" y="4" width="7" height="7" rx="2" stroke="#FFFFFF" stroke-width="1.8"></rect><rect x="13" y="4" width="7" height="7" rx="2" stroke="#FFFFFF" stroke-width="1.8"></rect><rect x="4" y="13" width="7" height="7" rx="2" stroke="#FFFFFF" stroke-width="1.8"></rect><rect x="13" y="13" width="7" height="7" rx="2" stroke="#FFFFFF" stroke-width="1.8"></rect></svg>Dashboard</div>
+        <div class="ti"><svg width="23" height="23" viewBox="0 0 24 24" fill="none"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2V3Z" stroke="#C8DDF0" stroke-width="1.8" stroke-linejoin="round"></path><path d="M9 8h6M9 12h6" stroke="#C8DDF0" stroke-width="1.8" stroke-linecap="round"></path></svg>Orders</div>
+        <div class="ti"><svg width="23" height="23" viewBox="0 0 24 24" fill="none"><path d="M4 5.5h16V16H9.5L4 20V5.5Z" stroke="#C8DDF0" stroke-width="1.8" stroke-linejoin="round"></path></svg>Messages</div>
+        <div class="ti"><svg width="23" height="23" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8.5" stroke="#C8DDF0" stroke-width="1.8"></circle><path d="M12 7.5v9M14.5 9.5c-.5-1-4.8-1.3-4.8.7s5 1 4.8 3.1c-.2 1.9-4.3 1.7-5-.4" stroke="#5A6B7F" stroke-width="1.6" stroke-linecap="round"></path></svg>Donations</div>
+        <div class="ti"><svg width="23" height="23" viewBox="0 0 24 24" fill="none"><path d="M4 20l4.5-1L20 7.5l-3.5-3.5L5 15.5 4 20Z" stroke="#C8DDF0" stroke-width="1.8" stroke-linejoin="round"></path></svg>Content</div>
+      </div>
+    </div></div>
+    <div class="phw"><div class="lbl">TEAM ORDERS · CAFÉ STATION</div><div class="ph" style="background:#C8DDF0">
+      <div style="padding:64px 20px 0">
+        <div class="kick">TEAM · ADMIN</div>
+        <div class="h1">Orders</div>
+      </div>
+      <div class="seg" style="margin:14px 16px 0"><div class="sgb sga">Café</div><div class="sgb">Bookstore</div><div class="sgb">Events</div></div>
+      <div style="display:flex;flex-direction:column;gap:10px;padding:14px 16px">
+        <div style="background:#FFFFFF;border:1px solid #C8DDF0;border-radius:16px;padding:14px 15px">
+          <div style="display:flex;align-items:center;gap:8px"><div style="flex:1;font-size:14px;font-weight:700">Rosa M.</div><span class="pill" style="color:#0F2A47;background:#C8DDF0">PAID</span></div>
+          <div style="margin-top:5px;font-size:13px;color:#0F2A47">Pastelón × 2</div>
+          <div style="margin-top:2px;font-size:11.5px;color:#5A6B7F">Pickup · 10 AM service</div>
+          <div style="margin-top:9px;background:#C8DDF0;border-radius:12px;padding:8px 11px;font-size:11.5px;font-weight:500;color:#0F2A47">Pre-Order · paid Saturday 4:12 PM</div>
+          <div style="margin-top:11px;display:flex;align-items:center;gap:8px"><span class="pill" style="background:rgba(212,169,74,.22);color:#0F2A47;padding:8px 15px;font-size:11.5px">To prepare</span><span style="font-size:10.5px;color:#5A6B7F">tap to advance</span></div>
+        </div>
+        <div style="background:#FFFFFF;border:1px solid #C8DDF0;border-radius:16px;padding:14px 15px">
+          <div style="display:flex;align-items:center;gap:8px"><div style="flex:1;font-size:14px;font-weight:700">James T.</div><span class="pill" style="color:#0F2A47;background:#C8DDF0">PAID</span></div>
+          <div style="margin-top:5px;font-size:13px;color:#0F2A47">Soul Food Bowl × 1</div>
+          <div style="margin-top:2px;font-size:11.5px;color:#5A6B7F">Pickup · 12 PM service</div>
+          <div style="margin-top:11px;display:flex;align-items:center;gap:8px"><span class="pill" style="background:#C8DDF0;color:#0F2A47;padding:8px 15px;font-size:11.5px">Ready</span><span style="font-size:10.5px;color:#5A6B7F">tap to advance</span></div>
+        </div>
+        <div style="background:#FFFFFF;border:1px solid #C8DDF0;border-radius:16px;padding:14px 15px">
+          <div style="display:flex;align-items:center;gap:8px"><div style="flex:1;font-size:14px;font-weight:700">Angela P.</div><span class="pill" style="color:#0F2A47;background:rgba(212,169,74,.22)">UNPAID</span></div>
+          <div style="margin-top:5px;font-size:13px;color:#0F2A47">Honey Sriracha Salmon Bowl × 3</div>
+          <div style="margin-top:2px;font-size:11.5px;color:#5A6B7F">Pickup · 10 AM service</div>
+          <div style="margin-top:9px;background:#C8DDF0;border-radius:12px;padding:8px 11px;font-size:11.5px;font-weight:500;color:#0F2A47">Pre-Order · payment pending</div>
+          <div style="margin-top:11px;display:flex;align-items:center;gap:8px"><span class="pill" style="background:rgba(212,169,74,.22);color:#0F2A47;padding:8px 15px;font-size:11.5px">To prepare</span><span style="font-size:10.5px;color:#5A6B7F">tap to advance</span></div>
+        </div>
+      </div>
+      <div class="tb">
+        <div class="ti"><svg width="23" height="23" viewBox="0 0 24 24" fill="none"><rect x="4" y="4" width="7" height="7" rx="2" stroke="#C8DDF0" stroke-width="1.8"></rect><rect x="13" y="4" width="7" height="7" rx="2" stroke="#C8DDF0" stroke-width="1.8"></rect><rect x="4" y="13" width="7" height="7" rx="2" stroke="#C8DDF0" stroke-width="1.8"></rect><rect x="13" y="13" width="7" height="7" rx="2" stroke="#C8DDF0" stroke-width="1.8"></rect></svg>Dashboard</div>
+        <div class="ti on"><svg width="23" height="23" viewBox="0 0 24 24" fill="none"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2V3Z" stroke="#FFFFFF" stroke-width="1.8" stroke-linejoin="round"></path><path d="M9 8h6M9 12h6" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"></path></svg>Orders</div>
+        <div class="ti"><svg width="23" height="23" viewBox="0 0 24 24" fill="none"><path d="M4 5.5h16V16H9.5L4 20V5.5Z" stroke="#C8DDF0" stroke-width="1.8" stroke-linejoin="round"></path></svg>Messages</div>
+        <div class="ti"><svg width="23" height="23" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8.5" stroke="#C8DDF0" stroke-width="1.8"></circle><path d="M12 7.5v9M14.5 9.5c-.5-1-4.8-1.3-4.8.7s5 1 4.8 3.1c-.2 1.9-4.3 1.7-5-.4" stroke="#5A6B7F" stroke-width="1.6" stroke-linecap="round"></path></svg>Donations</div>
+        <div class="ti"><svg width="23" height="23" viewBox="0 0 24 24" fill="none"><path d="M4 20l4.5-1L20 7.5l-3.5-3.5L5 15.5 4 20Z" stroke="#C8DDF0" stroke-width="1.8" stroke-linejoin="round"></path></svg>Content</div>
+      </div>
+    </div></div>
+  </div>
+</section>
+
+<section class="page" id="p6">
+  <p class="cap">06 · VIEW SWITCH &amp; SIGN IN</p>
+  <div class="row">
+    <div class="phw"><div class="lbl">MEMBER ⇄ TEAM SWITCH · BOTTOM SHEET</div><div class="ph" style="background:#FAF5EB">
+      <div style="position:absolute;inset:0;background:rgba(16,22,38,.45)"></div>
+      <div style="position:absolute;left:0;right:0;bottom:0;background:#FAF5EB;border-radius:26px 26px 0 0;padding:14px 18px 40px">
+        <div style="width:38px;height:4.5px;border-radius:99px;background:#C8DDF0;margin:0 auto"></div>
+        <div style="margin-top:18px;text-align:center">
+          <div style="font:500 19px 'Roboto',sans-serif;color:#0F2A47">Switch view</div>
+          <div style="margin-top:4px;font-size:12px;color:#5A6B7F">Denise Carter · staff account · one login</div>
+        </div>
+        <div style="margin-top:18px;display:flex;flex-direction:column;gap:10px">
+          <div style="border:2px solid #0F2A47;background:#FFFFFF;border-radius:18px;padding:16px;display:flex;align-items:center;gap:13px">
+            <div style="width:42px;height:42px;border-radius:14px;background:#C8DDF0;display:flex;align-items:center;justify-content:center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.6" stroke="#0F2A47" stroke-width="1.8"></circle><path d="M4.5 20c1.4-3.7 5.4-4.6 7.5-4.6s6.1.9 7.5 4.6" stroke="#0F2A47" stroke-width="1.8" stroke-linecap="round"></path></svg></div>
+            <div style="flex:1"><div style="font-size:15px;font-weight:700">Member View</div><div style="margin-top:2px;font-size:12px;color:#5A6B7F">Worship, order, give — like the congregation</div></div>
+            <div style="width:24px;height:24px;border-radius:50%;background:#0F2A47;display:flex;align-items:center;justify-content:center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+          </div>
+          <div style="border:2px solid #C8DDF0;background:#FFFFFF;border-radius:18px;padding:16px;display:flex;align-items:center;gap:13px">
+            <div style="width:42px;height:42px;border-radius:14px;background:#0F2A47;display:flex;align-items:center;justify-content:center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="4" y="4" width="7" height="7" rx="2" stroke="#C8DDF0" stroke-width="1.8"></rect><rect x="13" y="4" width="7" height="7" rx="2" stroke="#C8DDF0" stroke-width="1.8"></rect><rect x="4" y="13" width="7" height="7" rx="2" stroke="#C8DDF0" stroke-width="1.8"></rect><rect x="13" y="13" width="7" height="7" rx="2" stroke="#C8DDF0" stroke-width="1.8"></rect></svg></div>
+            <div style="flex:1"><div style="display:flex;align-items:center;gap:7px"><span style="font-size:15px;font-weight:700">Team View</span><span style="font-size:9.5px;font-weight:500;letter-spacing:.06em;color:#0F2A47;background:rgba(212,169,74,.22);border-radius:5px;padding:2px 6px">ADMIN</span></div><div style="margin-top:2px;font-size:12px;color:#5A6B7F">Orders, users, donations &amp; content</div></div>
+          </div>
+        </div>
+      </div>
+    </div></div>
+    <div class="phw"><div class="lbl">SIGN IN · EMAIL + ONE-TIME PIN</div><div class="ph">
+      <div style="display:flex;flex-direction:column;justify-content:center;height:100%;padding:0 28px 40px;box-sizing:border-box">
+        <img src="assets/fgcai-logo.png" alt="FGCAI" style="width:76px;height:76px;border-radius:50%;margin:0 auto">
+        <div style="margin-top:20px;text-align:center;font:700 26px 'Roboto',sans-serif;color:#0F2A47">Welcome to FGCAI</div>
+        <div style="margin-top:6px;text-align:center;font-size:13px;line-height:1.5;color:#5A6B7F">Sign in with your email — we'll send you a one-time PIN. No passwords to remember.</div>
+        <div class="flab" style="margin-top:28px">Email</div>
+        <div class="inp" style="margin-top:7px;color:#0F2A47">denise.carter@gmail.com</div>
+        <div class="cta" style="margin-top:16px">Email me a PIN</div>
+        <div style="margin-top:16px;text-align:center;font-size:11.5px;color:#5A6B7F">First time here? The same PIN signs you up.</div>
+        <div style="margin-top:36px;display:flex;gap:8px;justify-content:center">
+          <div style="width:38px;height:46px;border-radius:12px;border:1.5px solid #0F2A47;background:#FFFFFF;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:700;color:#0F2A47">4</div>
+          <div style="width:38px;height:46px;border-radius:12px;border:1.5px solid #0F2A47;background:#FFFFFF;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:700;color:#0F2A47">8</div>
+          <div style="width:38px;height:46px;border-radius:12px;border:1.5px solid #0F2A47;background:#FFFFFF;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:700;color:#0F2A47">2</div>
+          <div style="width:38px;height:46px;border-radius:12px;border:1.5px solid #C8DDF0;background:#FFFFFF"></div>
+          <div style="width:38px;height:46px;border-radius:12px;border:1.5px solid #C8DDF0;background:#FFFFFF"></div>
+          <div style="width:38px;height:46px;border-radius:12px;border:1.5px solid #C8DDF0;background:#FFFFFF"></div>
+        </div>
+        <div style="margin-top:10px;text-align:center;font:600 10.5px 'Roboto',sans-serif;letter-spacing:.12em;color:#5A6B7F">PIN ENTRY · NEXT STEP</div>
+      </div>
+    </div></div>
+  </div>
+</section>
+
+</doc-page>
+<script src="doc-page.js"></script>
+</body>
+</html>
